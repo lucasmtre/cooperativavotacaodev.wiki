@@ -67,4 +67,3 @@ Para fins de exercício, a segurança das interfaces pode ser abstraída e qualq
   * Postman(Teste Local): TestesCooperativaVotacaoLocal.postman_collection.json
   * Postman(Teste Heroku): TesteCooperativaVotacaoHeroku.postman_collection.json
 
-Instruções de Testes
